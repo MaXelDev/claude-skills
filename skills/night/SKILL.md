@@ -33,5 +33,12 @@ Semaine : à 90 %, finir et s'arrêter ; à 97 %, arrêt immédiat, sans reprise
 - Rien d'irréversible, rien de publié ni envoyé à quelqu'un, aucun achat, aucun `sudo`.
 - Noter l'avancement après chaque tâche finie.
 
+## Quand les tâches données sont toutes finies
+S'il existe une to-do de l'utilisateur (sa mémoire, son `CLAUDE.md` ou un `TODO.md` du projet en cours), la finir de haut en bas.
+1. Seulement ce qui se fait sans lui : laisser ce qui demande son accord, son choix ou un essai de sa part.
+2. Une tâche à la fois, testée, enregistrée par un commit local sans push. Mêmes règles de quota.
+3. Tâche finie → la cocher ou la retirer. Tâche bloquée → noter pourquoi, passer à la suivante.
+4. To-do vide, absente ou tout bloqué → s'arrêter ; ne pas inventer de travail.
+
 ## Au matin
-Message court : ce qui est fini (avec les fichiers), ce qui ne l'est pas et pourquoi, ce que l'utilisateur doit décider ou vérifier. Arrêter la tâche qui garde le PC éveillé et supprimer les reprises programmées.
+Message court : ce qui est fini (avec les fichiers ; à part, ce qui vient de la to-do), ce qui ne l'est pas et pourquoi, ce que l'utilisateur doit décider ou vérifier. Arrêter la tâche qui garde le PC éveillé et supprimer les reprises programmées.
