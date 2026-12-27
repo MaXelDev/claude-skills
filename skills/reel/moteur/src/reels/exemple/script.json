@@ -1,0 +1,6 @@
+{
+  "phrases": [
+    {"id": "accroche", "texte": "Une phrase, une *idée*."},
+    {"id": "suite", "texte": "Et le même *objet* devient le plan suivant.", "pause": 0.6}
+  ]
+}

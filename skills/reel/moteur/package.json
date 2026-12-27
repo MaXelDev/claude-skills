@@ -1,0 +1,21 @@
+{
+  "name": "moteur-reel",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "types": "tsc --noEmit",
+    "test": "esbuild src/lib.test.ts --bundle --platform=node --loader:.css=empty --log-level=error | node"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.2.0",
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@remotion/cli": "4.0.551",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}

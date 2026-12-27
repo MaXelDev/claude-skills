@@ -1,0 +1,91 @@
+{
+ "duree": 4.432,
+ "phrases": [
+  {
+   "id": "accroche",
+   "debut": 0.0,
+   "fin": 1.1,
+   "mots": [
+    {
+     "mot": "Une",
+     "cle": false,
+     "debut": 0.0,
+     "fin": 0.14
+    },
+    {
+     "mot": "phrase,",
+     "cle": false,
+     "debut": 0.14,
+     "fin": 0.4
+    },
+    {
+     "mot": "une",
+     "cle": false,
+     "debut": 0.62,
+     "fin": 0.9
+    },
+    {
+     "mot": "idée.",
+     "cle": true,
+     "debut": 0.9,
+     "fin": 1.1
+    }
+   ]
+  },
+  {
+   "id": "suite",
+   "debut": 1.36,
+   "fin": 3.58,
+   "mots": [
+    {
+     "mot": "Et",
+     "cle": false,
+     "debut": 1.36,
+     "fin": 1.78
+    },
+    {
+     "mot": "le",
+     "cle": false,
+     "debut": 1.78,
+     "fin": 1.92
+    },
+    {
+     "mot": "même",
+     "cle": false,
+     "debut": 1.92,
+     "fin": 2.08
+    },
+    {
+     "mot": "objet",
+     "cle": true,
+     "debut": 2.08,
+     "fin": 2.38
+    },
+    {
+     "mot": "devient",
+     "cle": false,
+     "debut": 2.38,
+     "fin": 2.88
+    },
+    {
+     "mot": "le",
+     "cle": false,
+     "debut": 2.88,
+     "fin": 3.02
+    },
+    {
+     "mot": "plan",
+     "cle": false,
+     "debut": 3.02,
+     "fin": 3.2
+    },
+    {
+     "mot": "suivant.",
+     "cle": false,
+     "debut": 3.2,
+     "fin": 3.58
+    }
+   ]
+  }
+ ]
+}
